@@ -13,3 +13,9 @@ t[['a']] != t['a']
 t[['a']] == t.projection(['a']) == t.select(['a'])
 t['a', 'b'] == t.projection(['a', 'b'])
 ```
+
+- Python `&` operator binds tighter than `==`
+   - different from `and` which binds looser
+- Ibis uses `&` to mean "and"
+   - Python `and` binds more tightly than `==`, but `&` binds more loosely
+   - therefore `&`ed expressions must always be wrapped in parentheses
