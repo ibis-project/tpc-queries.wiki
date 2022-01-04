@@ -14,6 +14,6 @@ t[['a']] == t.projection(['a']) == t.select(['a'])
 t['a', 'b'] == t.projection(['a', 'b'])
 ```
 
-- Ibis uses `&` to mean "and"
-   - Python `and` binds more tightly than `==`, but `&` binds more loosely
-   - therefore `&`ed expressions must always be wrapped in parentheses
+- Ibis uses bitwise ops for "and" (`&`) "or" (`|`) "not" (`~`)
+   - Python `and`/`or` bind more tightly than comparison operators like `==`, but `&` and `|` bind more loosely
+   - therefore expressions for `&` and `|` must always be wrapped in parentheses
